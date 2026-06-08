@@ -1,0 +1,9 @@
+.DS_Store
+.env
+*.log
+private/
+data/
+exports/
+attachments/
+screenshots/
+
